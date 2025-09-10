@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Tasks</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <header class="app-header">
+            <h1>Kids Tasks</h1>
+            <div class="header-actions">
+                <button id="import-btn" class="btn btn-secondary">Import</button>
+                <button id="export-btn" class="btn btn-secondary">Export</button>
+            </div>
+        </header>
+        
+        <main class="app-main">
+            <div id="kid-selector" class="kid-selector">
+                <!-- Kid selector will be rendered here -->
+            </div>
+            
+            <div id="task-board" class="task-board">
+                <!-- Task board will be rendered here -->
+            </div>
+            
+            <div id="task-manager" class="task-manager">
+                <!-- Task management controls will be rendered here -->
+            </div>
+        </main>
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

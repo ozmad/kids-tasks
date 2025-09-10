@@ -1,0 +1,22 @@
+{
+  "name": "kids-tasks",
+  "version": "1.0.0",
+  "description": "A browser-based task management app for kids to manage their daily routines",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": ["kids", "tasks", "routine", "morning", "children"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "vitest": "^1.0.0",
+    "@vitest/ui": "^1.0.0"
+  }
+}
